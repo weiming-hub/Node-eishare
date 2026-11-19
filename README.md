@@ -58,7 +58,7 @@
 |4| **Pella.app** | `100 MB` / `5 GB` / `10%` | 🔄 每 24 小时手动续期 |❌不开放 TCP/UDP 端口<br>✅**推荐xHTTP版Argo隧道+H3模式， 隧道协议必须：http2** |🟡 遇停机restart即可|
 |5| **Lunes Host** | `128 MB` / `512 MB` / `15%` | 🔄 每 15 天登录控制台=续期 |✅推荐xHTTP版Argo隧道+H3模式，隧道协议quic，备选TUIC|🟢 正常 |
 |6| **Katabump** | `308 MB` / `716 MB` / `25%` | 🔄 每 4 天手动续期 |✅推荐xHTTP版Argo隧道+H3模式，隧道协议quic，备选TUIC|🟢 正常 |
-|7| **host-ship** | `512 MB` / `1 GB` / `50%` | 🔄 手动续费，最长30天 |🟡疑似已对UDP封堵✅推荐xHTTP版Argo隧道+H3模式，隧道协议http2x4条连接|🟡 直连UDP封堵 |
+|7| **host-ship** | `512 MB` / `1 GB` / `50%` | 🔄 手动续费，最长30天 |✅推荐xHTTP版Argo隧道+H3模式，隧道协议http2x4条连接|🟢 正常，直连已恢复 |
 |8| **botkeep.cloud** | `512 MB` / `512 MB` / `50%` | 🔄 测试中 |❌ 封代理|❌ 封代理 |
 
 
@@ -68,8 +68,18 @@
 ---
 
 
-⚠️ **免责声明（Disclaimer）**
+<details>
+<summary><b>⚖️ 免责声明 / Disclaimer (点击展开)</b></summary>
 
-1. 本项目所提供的配置文件及部署脚本仅供网络运维、容器技术交流与个人学术测试使用。
-   
-2. 请在测试和使用过程中，严格遵守您所使用的服务商服务条款（TOS）及当地法律法规，切勿用于任何非法或违规用途。
+1. **使用范围**：本项目仅供网络研究、技术交流与学习使用，**严禁用于任何商业用途或违法违规行为**。
+2. **合规提醒**：使用者须严格遵守当地法律法规。因违规使用产生的法律责任与开发者无关。
+3. **滥用风险**：请遵守各平台TOS，若因违规或滥用导致账号封禁、数据丢失等后果，由使用者自行承担。
+4. **开源约束**：任何人或组织在使用、二次开发或分发本项目时，即代表已知晓并同意本声明的所有条款。
+
+</details>
+
+---
+
+### 📈 Star History
+
+[![Star History Chart](https://api.star-history.com/svg?repos=eishare/Node.js&type=Date)](https://star-history.com/#eishare/Node.js&Date)
